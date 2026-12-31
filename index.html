@@ -19,14 +19,14 @@ nav{display:grid;gap:24px}
 summary{display:flex;align-items:center;gap:14px;padding:14px 18px;font-size:1.4rem;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";margin-left:auto;font-size:1.8rem;color:var(--hot)}
-details[open] summary::after{content:"–"}
+details[open] > summary::after{content:"-"}
 summary{margin:8px;background:linear-gradient(#ffd6f7 0 33%,#ffb3f0 0 72%,#ffa6d9 0);box-shadow:inset 0 4px #fff,inset 0 -4px #b8b8ff}
 details[open] summary,summary:hover{background:linear-gradient(#e4e4ff 0 33%,#b8b8ff 0 72%,#cc85d1 0)}
 header.box{box-shadow:0 -4px #fff,0 4px #fff,-4px 0 #fff,4px 0 #fff,inset 0 0 0 4px #fff,8px 8px 0 rgba(152,70,128,.45)}
 .in{margin:0 8px 8px}
 summary:focus-visible,a:focus-visible{outline:4px dashed var(--hot);outline-offset:4px}
 .in{padding:6px 18px 18px;border-top:4px solid #fff}
-details[open] .in{animation:drop .35s steps(6)}
+details[open] > .in{animation:drop .35s steps(6)}
 @keyframes drop{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 h3{margin:14px 0 0;font-size:1.15rem}
 p{margin:6px 0}
@@ -43,16 +43,16 @@ details[open] summary,summary:hover{background:linear-gradient(rgba(184,184,255,
 details[open] summary{margin:8px 8px 0}
 .in{margin:0 16px 16px;background:#fff0fa}
 header.box{padding:32px}
-details.box{background:linear-gradient(#ffb3f0 0 60%,#ffa6d9 0);box-shadow:0 -4px #fff,0 4px #fff,-4px 0 #fff,4px 0 #fff,inset 8px 8px #fff,inset -8px -8px #cc85d1,10px 10px 0 rgba(112,52,92,.45)}
-details.box[open] summary,details.box summary:hover{background:#b8b8ff}
-details.box .in{background:#fff}
-header.box{background:#ffdcea;box-shadow:0 -4px #fff,0 4px #fff,-4px 0 #fff,4px 0 #fff,8px 8px 0 rgba(152,70,128,.45)}
+    details.box{background:linear-gradient(#ffb3f0 0 60%,#ffa6d9 0);box-shadow:0 -4px #fff,0 4px #fff,-4px 0 #fff,4px 0 #fff,inset 8px 8px #fff,inset -8px -8px #cc85d1,10px 10px 0 rgba(112,52,92,.45)}
+      details.box[open] summary,details.box summary:hover{background:#b8b8ff}
+      details.box .in{background:#fff}
+      header.box{background:#ffdcea;box-shadow:0 -4px #fff,0 4px #fff,-4px 0 #fff,4px 0 #fff,8px 8px 0 rgba(152,70,128,.45)}
 summary{font-size:1.15rem}
 h3{font-size:1rem}
 header h3{font-size:1.7rem;margin-top:22px}
-.contact{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:22px}
-.contact svg{display:block}
-.phone{font-family:"Silkscreen",monospace;text-decoration:none;white-space:nowrap}
+  .contact{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:22px}
+  .contact svg{display:block}
+  .phone{font-family:"Silkscreen",monospace;text-decoration:none;white-space:nowrap}
 header strong{font-family:"Silkscreen",monospace;font-weight:400}
 .frame{display:block;width:calc(100% - 32px);height:auto;margin:20px auto;border:8px solid #fff;box-shadow:0 -6px #ffa6d9,0 6px #ffa6d9,-6px 0 #ffa6d9,6px 0 #ffa6d9,12px 12px 0 #b8b8ff}
 /* Mini-panels inside Projects */
@@ -107,7 +107,7 @@ header strong{font-family:"Silkscreen",monospace;font-weight:400}
   @media (min-width:721px){
     body {
       background-size: cover;
-      background-position: right 21%;
+      background-position: right 18%;
       background-repeat: no-repeat;
     }
   }
