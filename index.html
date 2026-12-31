@@ -32,7 +32,16 @@ h3{margin:14px 0 0;font-size:1.15rem}
 p{margin:6px 0}
 a{color:var(--ink);text-decoration-color:var(--hot);text-decoration-thickness:3px}
 svg{shape-rendering:crispEdges;flex:none}
-@media(min-width:1000px){main{max-width:1110px;margin-left:3vw;grid-template-columns:1.2fr 1.3fr}}
+@media(min-width:1000px){
+  main{
+    max-width:1550px;
+    margin-left:3vw;
+    grid-template-columns:minmax(470px, 1fr) 2.2fr;
+  }
+  header h1{
+    white-space:nowrap;
+  }
+}
 .in ul{margin:8px 0;padding-left:22px}
 .in li{margin:6px 0}
 @media(max-width:720px){main{grid-template-columns:1fr;padding-top:24px}}
@@ -107,7 +116,7 @@ header strong{font-family:"Silkscreen",monospace;font-weight:400}
   @media (min-width:721px){
     body {
       background-size: cover;
-      background-position: right 14%;
+      background-position: right 29%;
       background-repeat: no-repeat;
     }
   }
